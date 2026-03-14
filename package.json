@@ -1,0 +1,30 @@
+{
+  "name": "steven-dbz",
+  "version": "1.0.0",
+  "description": "My Dragon Ball API Built on Node JS",
+  "keywords": [
+    "DBZ",
+    "NODE",
+    "LEARNING"
+  ],
+  "homepage": "https://github.com/StevenRaj21/StevenDBZAPI#readme",
+  "bugs": {
+    "url": "https://github.com/StevenRaj21/StevenDBZAPI/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/StevenRaj21/StevenDBZAPI.git"
+  },
+  "license": "ISC",
+  "author": "STEVEN",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node badserver.js",
+    "steven": "nodemon server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
